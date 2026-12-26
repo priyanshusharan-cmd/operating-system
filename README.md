@@ -1,277 +1,79 @@
 <div align="center">
 
-# 🖥️ Operating System
+# ⚙️ Operating Systems Laboratory
 
-### BMS College of Engineering, Bengaluru
+### 23CS4PCOPS · B.M.S. College of Engineering
 
-<p>
-<img src="https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c" />
-<img src="https://img.shields.io/badge/Course-Operating%20Systems-green?style=for-the-badge" />
-<img src="https://img.shields.io/badge/BMSCE-Laboratory-red?style=for-the-badge" />
-<img src="https://img.shields.io/badge/GCC-Compiler-orange?style=for-the-badge" />
-</p>
+*Scheduling, synchronization, deadlock, memory, file and disk algorithms simulated in C*
+
+![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c&logoColor=white)
+![Programs](https://img.shields.io/badge/Programs-33-purple?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+**Priyanshu Sharan** · 1WA24CS223 · 4th Semester · Department of CSE
 
 </div>
 
 ---
 
-# 📚 Operating System Laboratory Programs
-
-Complete collection of Operating System laboratory programs implemented in **C Language** as part of the **Operating Systems Course** at **BMS College of Engineering (BMSCE)**.
+📄 **[View the complete Lab Record (PDF)](record.pdf)**
 
 ---
 
-# 👨‍🎓 Student & Course Information
+## 👨‍🎓 Student & Course Information
 
-| 👨‍🎓 Student Information | Details | 👩‍🏫 Course Information | Details |
+<div align="center">
+
+| Student | Details | Course | Details |
 |---|---|---|---|
-| **Name** | Priyanshu Sharan | **Course** | Operating Systems Laboratory |
-| **USN** | 1WA24CS223 | **Faculty** | Dr. Seema Patil |
-| **Semester** | 4th Semester | **Department** | Computer Science and Engineering |
-| **Department** | Computer Science and Engineering | **Language Used** | C |
-| **Institution** | BMS College of Engineering | **Compiler** | GCC |
+| **Name** | Priyanshu Sharan | **Course Title** | Operating Systems |
+| **USN** | 1WA24CS223 | **Course Code** | 23CS4PCOPS |
+| **Department** | Computer Science and Engineering | **Faculty** | Dr. Seema Patil |
+| **Institution** | B.M.S. College of Engineering | **Term** | Feb 2026 to June 2026 |
+
+</div>
 
 ---
 
-# 🎯 Repository Highlights
+## 📚 Programs
 
-✅ Complete Laboratory Program Collection
+<div align="center">
 
-✅ All Programs Written in C
+|  | Topic | Programs |
+|:-:|---|---|
+| ⏱️ | [**CPU scheduling**](cpu-scheduling) | [First come first served](cpu-scheduling/first-come-first-served-scheduling.c)<br>[Multilevel queue](cpu-scheduling/multilevel-queue-scheduling.c)<br>[Priority non preemptive](cpu-scheduling/priority-scheduling-non-preemptive.c)<br>[Priority preemptive](cpu-scheduling/priority-scheduling-preemptive.c)<br>[Round robin](cpu-scheduling/round-robin-scheduling.c)<br>[Shortest job first non preemptive](cpu-scheduling/shortest-job-first-non-preemptive-scheduling.c)<br>[Shortest job first preemptive](cpu-scheduling/shortest-job-first-preemptive-scheduling.c) |
+| ⏰ | [**Real-time scheduling**](real-time-scheduling) | [Earliest deadline first](real-time-scheduling/earliest-deadline-first-scheduling.c)<br>[Proportional lottery](real-time-scheduling/proportional-lottery-scheduling.c)<br>[Rate monotonic](real-time-scheduling/rate-monotonic-scheduling.c) |
+| 🔄 | [**Process synchronization**](synchronization) | [Dining philosophers](synchronization/dining-philosophers-problem.c)<br>[Producer consumer](synchronization/producer-consumer-problem.c) |
+| 🔒 | [**Deadlock handling**](deadlock) | [Banker's algorithm](deadlock/bankers-algorithm.c)<br>[Deadlock detection](deadlock/deadlock-detection-algorithm.c) |
+| 🧩 | [**Memory allocation**](memory-allocation) | [Best fit](memory-allocation/best-fit-memory-allocation.c)<br>[First fit](memory-allocation/first-fit-memory-allocation.c)<br>[Worst fit](memory-allocation/worst-fit-memory-allocation.c) |
+| 📄 | [**Page replacement**](page-replacement) | [FIFO](page-replacement/fifo-page-replacement.c)<br>[LRU](page-replacement/lru-page-replacement.c)<br>[Optimal](page-replacement/optimal-page-replacement.c) |
+| 💾 | [**File allocation**](file-allocation) | [Indexed](file-allocation/indexed-file-allocation.c)<br>[Linked](file-allocation/linked-file-allocation.c)<br>[Sequential](file-allocation/sequential-file-allocation.c) |
+| 🗂️ | [**File organization**](file-organization) | [Hierarchical directory](file-organization/hierarchical-directory.c)<br>[Single level directory](file-organization/single-level-directory.c)<br>[Two level directory](file-organization/two-level-directory.c) |
+| 💿 | [**Disk scheduling**](disk-scheduling) | [C-LOOK](disk-scheduling/c-look-disk-scheduling.c)<br>[FCFS](disk-scheduling/fcfs-disk-scheduling.c)<br>[SCAN](disk-scheduling/scan-disk-scheduling.c)<br>[SSTF](disk-scheduling/sstf-disk-scheduling.c) |
+| ✏️ | [**Practice programs**](practice) | [Check duplicates in array](practice/check-duplicates-in-array.c)<br>[Find smallest element in array](practice/find-smallest-element-in-array.c)<br>[Linear and binary search](practice/linear-and-binary-search.c) |
 
-✅ Algorithm Included for Every Program
-
-✅ Sample Output Included
-
-✅ Clean and Well Documented Code
-
-✅ Covers Operating Systems Laboratory Concepts
-
----
-
-# 🧠 Topics Covered
-
-## 🔹 CPU Scheduling Algorithms
-
-- First Come First Serve (FCFS)
-- Shortest Job First (SJF)
-- Priority Scheduling
-- Round Robin Scheduling
-- Multilevel Queue Scheduling
-- Earliest Deadline First Scheduling
-- Rate Monotonic Scheduling
-- Proportional (Lottery) Scheduling
+</div>
 
 ---
 
-## 🔹 Process Synchronization
-
-- Producer Consumer Problem
-- Dining Philosophers Problem
-
----
-
-## 🔹 Deadlock Handling
-
-- Banker's Algorithm
-- Deadlock Detection Algorithm
-
----
-
-## 🔹 Memory Allocation Techniques
-
-- First Fit
-- Best Fit
-- Worst Fit
-
----
-
-## 🔹 Page Replacement Algorithms
-
-- FIFO
-- LRU
-- Optimal
-
----
-
-## 🔹 File Allocation Techniques
-
-- Sequential Allocation
-- Indexed Allocation
-- Linked Allocation
-
----
-
-## 🔹 File Organization Techniques
-
-- Single Level Directory
-- Two Level Directory
-- Hierarchical Directory
-
----
-
-## 🔹 Disk Scheduling Algorithms
-
-- FCFS Disk Scheduling
-- SCAN Disk Scheduling
-- SSTF Disk Scheduling
-- C-LOOK Disk Scheduling
-
----
-
-# 📂 Laboratory Programs
-
-| Lab No. | Program Category | Programs |
-|----------|------------------|-----------|
-| 1 | CPU Scheduling | FCFS, SJF, Priority, Round Robin |
-| 2 | Multi Level Queue Scheduling | Multilevel Queue |
-| 3 | Real Time Scheduling | EDF, RMS, Lottery Scheduling |
-| 4 | Synchronization | Producer Consumer, Dining Philosophers |
-| 5 | Deadlock Handling | Banker's Algorithm, Deadlock Detection |
-| 6 | Memory Allocation | First Fit, Best Fit, Worst Fit |
-| 7 | Page Replacement | FIFO, LRU, Optimal |
-| 8 | File Allocation | Sequential, Indexed, Linked |
-| 9 | File Organization | Single Level, Two Level, Hierarchical |
-| 10 | Disk Scheduling | FCFS, SCAN, SSTF, C-LOOK |
-
----
-
-# 📊 Repository Statistics
-
-| Category | Count |
-|-----------|--------|
-| CPU Scheduling Programs | 6 |
-| Real Time Scheduling Programs | 3 |
-| Synchronization Programs | 2 |
-| Deadlock Programs | 2 |
-| Memory Allocation Programs | 3 |
-| Page Replacement Programs | 3 |
-| File Allocation Programs | 3 |
-| File Organization Programs | 3 |
-| Disk Scheduling Programs | 4 |
-
-### 📌 Total Programs: 30
-
----
-
-# ⚙️ Compilation
+## 🚀 Getting Started
 
 ```bash
-gcc filename.c -o output
+git clone https://github.com/priyanshusharan-cmd/operating-system.git
+cd operating-system
+
+gcc cpu-scheduling/round-robin-scheduling.c -o round-robin
+./round-robin
 ```
 
----
-
-# ▶️ Execution
-
-### Linux / macOS
-
-```bash
-./output
-```
-
-### Windows
-
-```bash
-output.exe
-```
-
----
-
-# 🛠️ Technologies Used
-
-- C Programming Language
-- GCC Compiler
-- Visual Studio Code
-- Git
-- GitHub
-
----
-
-# 📖 Learning Outcomes
-
-- Understanding CPU Scheduling Techniques
-- Process Synchronization Concepts
-- Deadlock Prevention and Detection
-- Memory Management Techniques
-- Page Replacement Policies
-- File Allocation Methods
-- File System Organization
-- Disk Scheduling Algorithms
-
----
-
-# 📁 Repository Structure
-
-```text
-Operating-System/
-│
-├── CPU-Scheduling/
-│   ├── FCFS.c
-│   ├── SJF.c
-│   ├── Priority.c
-│   └── RoundRobin.c
-│
-├── Real-Time-Scheduling/
-│   ├── EDF.c
-│   ├── RMS.c
-│   └── Lottery.c
-│
-├── Synchronization/
-│   ├── ProducerConsumer.c
-│   └── DiningPhilosophers.c
-│
-├── Deadlock/
-│   ├── BankersAlgorithm.c
-│   └── DeadlockDetection.c
-│
-├── Memory-Allocation/
-│   ├── FirstFit.c
-│   ├── BestFit.c
-│   └── WorstFit.c
-│
-├── Page-Replacement/
-│   ├── FIFO.c
-│   ├── LRU.c
-│   └── Optimal.c
-│
-├── File-Allocation/
-│   ├── Sequential.c
-│   ├── Indexed.c
-│   └── Linked.c
-│
-├── File-Organization/
-│   ├── SingleLevelDirectory.c
-│   ├── TwoLevelDirectory.c
-│   └── HierarchicalDirectory.c
-│
-├── Disk-Scheduling/
-│   ├── FCFS.c
-│   ├── SCAN.c
-│   ├── SSTF.c
-│   └── CLOOK.c
-│
-└── README.md
-```
-
----
-
-# ⭐ Operating System Laboratory Repository ⭐
-
-## Developed By
-
-### Priyanshu Sharan
-
-**USN:** 1WA24CS223
-
-**Department:** Computer Science and Engineering
-
-**Institution:** BMS College of Engineering, Bengaluru
+On Windows, run `round-robin.exe` instead. The producer-consumer program defines its own `wait()` and `signal()`, which clash with system functions on macOS, so compile that one on Linux or Windows.
 
 ---
 
 <div align="center">
 
-### 🌟 If you found this repository useful, consider giving it a star! 🌟
+⭐ If you found this repository useful, consider giving it a star!
+
+Released under the [MIT License](LICENSE)
 
 </div>
