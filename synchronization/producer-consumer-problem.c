@@ -41,11 +41,11 @@ int full = 0;
 
 int item = 0;
 
-void wait(int *s) {
+void sem_wait_op(int *s) {
     (*s)--;
 }
 
-void signal(int *s) {
+void sem_signal_op(int *s) {
     (*s)++;
 }
 
@@ -55,8 +55,8 @@ void produce() {
         return;
     }
 
-    wait(&empty);
-    wait(&mutex);
+    sem_wait_op(&empty);
+    sem_wait_op(&mutex);
 
     item++;
     buffer[in] = item;
@@ -64,8 +64,8 @@ void produce() {
 
     printf("Producer has produced: item%d\n", item);
 
-    signal(&mutex);
-    signal(&full);
+    sem_signal_op(&mutex);
+    sem_signal_op(&full);
 }
 
 void consume() {
@@ -74,16 +74,16 @@ void consume() {
         return;
     }
 
-    wait(&full);
-    wait(&mutex);
+    sem_wait_op(&full);
+    sem_wait_op(&mutex);
 
     int consumed = buffer[out];
     out = (out + 1) % BUFFER_SIZE;
 
     printf("Consumer has consumed: item%d\n", consumed);
 
-    signal(&mutex);
-    signal(&empty);
+    sem_signal_op(&mutex);
+    sem_signal_op(&empty);
 }
 
 int main() {

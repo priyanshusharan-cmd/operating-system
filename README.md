@@ -66,7 +66,7 @@ gcc cpu-scheduling/round-robin-scheduling.c -o round-robin
 ./round-robin
 ```
 
-On Windows, run `round-robin.exe` instead. The producer-consumer program defines its own `wait()` and `signal()`, which clash with system functions on macOS, so compile that one on Linux or Windows.
+On Windows, run `round-robin.exe` instead.
 
 ---
 
